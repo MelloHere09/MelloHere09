@@ -4,11 +4,12 @@ I write the tests and grading rubrics that decide which code survives: specs pre
 
 | Project | What it shows |
 |---|---|
+| [**spec-to-test-kit**](https://github.com/MelloHere09/spec-to-test-kit) | A new feature for [humanize](https://github.com/python-humanize/humanize) (Indian lakh/crore formatting), written as a coding task: 19-requirement spec, 97 hidden tests, a reference patch, and **17 wrong solutions the tests must reject** (all are). Repeat runs caught two flakiness bugs in my own kit. |
 | [**tested-calculators**](https://github.com/MelloHere09/tested-calculators) | 99 tests and a **98.7% mutation score** on two pricing calculators. The first suite scored 86%; the README walks through what the surviving mutants revealed. |
 | [**receptionist-evals**](https://github.com/MelloHere09/receptionist-evals) | An evaluation suite for a Hindi/English voice AI receptionist: 18 scripted calls, a 14-criterion rubric, code graders that are themselves tested, and an LLM judge that must quote its evidence. |
 | [**seed-vault**](https://github.com/MelloHere09/seed-vault) | My portfolio: a scroll-through Arctic seed vault in Three.js, built entirely from code (no models, no textures). |
 
-**Tools:** Python · JavaScript · pytest · Hypothesis · Vitest · fast-check · Stryker · Gemini API · Three.js
+**Tools:** Python · JavaScript · pytest · Hypothesis · Vitest · fast-check · Stryker · Docker · Gemini API · Three.js
 
 Before code I edited YouTube videos with 84M+ views, which is where I learned to find the exact frame where things break.
 
