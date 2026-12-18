@@ -4,6 +4,7 @@ I write the tests and grading rubrics that decide which code survives: specs pre
 
 | Project | What it shows |
 |---|---|
+| [**reward-hack-lab**](https://github.com/MelloHere09/reward-hack-lab) | Ten ways an RL agent can game a code grader (fake `==`, `conftest.py` hijack, `os._exit(0)`, reading hidden answers...). A naive grader is fooled by **9 of 10**; my hardened grader stops **all 10** while honest code still passes. Plus a flaky-task detector. |
 | [**spec-to-test-kit**](https://github.com/MelloHere09/spec-to-test-kit) | A new feature for [humanize](https://github.com/python-humanize/humanize) (Indian lakh/crore formatting), written as a coding task: 19-requirement spec, 97 hidden tests, a reference patch, and **17 wrong solutions the tests must reject** (all are). Repeat runs caught two flakiness bugs in my own kit. |
 | [**tested-calculators**](https://github.com/MelloHere09/tested-calculators) | 99 tests and a **98.7% mutation score** on two pricing calculators. The first suite scored 86%; the README walks through what the surviving mutants revealed. |
 | [**receptionist-evals**](https://github.com/MelloHere09/receptionist-evals) | An evaluation suite for a Hindi/English voice AI receptionist: 18 scripted calls, a 14-criterion rubric, code graders that are themselves tested, and an LLM judge that must quote its evidence. |
